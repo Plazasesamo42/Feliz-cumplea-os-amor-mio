@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <title>Tarjeta de Cumpleaños Interactiva</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="scene" aria-live="polite">
+    <div class="hint">Haz clic en la torta para abrir tu sorpresa</div>
+
+    <div
+      class="cake"
+      id="cake"
+      role="button"
+      aria-label="Abrir tarjeta de cumpleaños"
+      aria-controls="modal"
+      tabindex="0"
+    >
+      <div class="layer bottom"><div class="drip"></div></div>
+      <div class="layer middle"><div class="drip"></div></div>
+      <div class="layer top"><div class="drip"></div></div>
+      <div class="candle"></div>
+      <div class="flame" aria-hidden="true"></div>
+      <div class="plate" aria-hidden="true"></div>
+    </div>
+  </div>
+
+  <!-- Modal -->
+  <div class="backdrop" id="backdrop" aria-hidden="true"></div>
+  <div class="card" id="modal" role="dialog" aria-modal="true" aria-labelledby="title">
+    <div class="card-inner" id="card">
+      <h2 class="title" id="title">¡Feliz Cumple, mi niña linda!</h2>
+      <p class="subtitle">Hoy celebramos tu luz, tu risa y lo increíble que eres</p>
+
+      <div class="flowers" aria-hidden="true">
+        <div class="flower">
+          <div class="petal"></div><div class="petal"></div><div class="petal"></div><div class="petal"></div><div class="petal"></div>
+          <div class="center"></div><div class="leaf"></div>
+        </div>
+        <div class="flower">
+          <div class="petal"></div><div class="petal"></div><div class="petal"></div><div class="petal"></div><div class="petal"></div>
+          <div class="center"></div><div class="leaf"></div>
+        </div>
+        <div class="flower">
+          <div class="petal"></div><div class="petal"></div><div class="petal"></div><div class="petal"></div><div class="petal"></div>
+          <div class="center"></div><div class="leaf"></div>
+        </div>
+      </div>
+
+      <div class="message">
+    <p>Mi amor,</p>
+    <p>Hoy es un día especial, porque celebramos el regalo más bonito que me dio la vida: tú.</p>
+    <p>Cada momento a tu lado ha llenado mi corazón de alegría, calma y amor. Verte sonreír es mi mayor felicidad, y saber que comparto mis días contigo es más de lo que alguna vez soñé.</p>
+    <p>Deseo que este cumpleaños te traiga todo lo que mereces: risas sinceras, abrazos que te llenen el alma y motivos infinitos para seguir brillando como lo haces.</p>
+    <p>Gracias por ser tú, por tus detalles, por tu forma de querer y por todo lo que haces para hacerme sentir tan afortunado. Eres mi paz, mi inspiración y mi mejor historia.</p>
+    <p>Te amo con todo mi corazón, y quiero seguir celebrando contigo muchos cumpleaños más.</p>
+    <p>Feliz cumpleaños, mi vida. 🎂💖</p>
+    <p>Con todo mi amor,<br>Jhonny Plazasesamo</p>
+</div>
+
+      <div class="actions">
+        <button class="btn" id="replay">Lanzar confeti</button>
+        <button class="btn secondary" id="toggle-audio" aria-pressed="false" aria-label="Activar sonido">🔊 Sonido</button>
+        <button class="btn secondary" id="close">Cerrar</button>
+      </div>
+      <p class="footer-note">Feliz cumpleañossss</p>
+    </div>
+  </div>
+
+  <!-- Música de fondo -->
+  <audio id="bgm" src="./Cumpleaños Feliz, La Vaca Lola Canciones Infantiles  Toy Cantando.mp3" preload="auto" loop playsinline></audio>
+
+  <!-- Tu lógica -->
+  <script src="./script.js" defer></script>
+</body>
+</html>
